@@ -1,0 +1,108 @@
+
+
+.navbar{
+            background-color: brown;
+            padding: 15px 30px;
+            width: 100%;
+
+        }
+        .nav-container{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+
+        }
+        .logo{
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+        }
+        .nav-menu{
+            display: flex;
+            list-style: none;
+            gap: 40px;
+
+        }
+        .nav-link{
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+
+        }
+        .signup-btn{
+            padding: 8px 20px;
+            background-color: dodgerblue;
+            color: black;
+            border-radius: 20px;
+            border: none;
+
+        }
+        .signup-btn:hover{
+            background-color: black;
+            color: white;
+
+        }
+        .nav-link:hover{
+            color: black;
+            background-color: whitesmoke;
+            padding: 8px;
+            border-radius: 10px;
+
+        }
+        .hero-text{
+            color: darkblue; main{
+            background-color: darkcyan;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 1000px;
+
+        }
+        h1{
+            color: darkblue;
+            text-align: center;
+            text-decoration: underline;
+        }
+        h2{
+            color: darkblue;
+           border-bottom: 2px solid white;
+
+
+
+
+        }
+        .hero-image{
+            background-image: url("university-hospital-ulm-1366019_1280.jpg");
+            height: 400px;
+            font-size: 49px;
+            font-weight: bold;
+            position: relative;
+            top: 50%;
+            /*text-align: center;*/
+
+        }
+        iframe{
+            background-color: darkblue;
+
+
+
+        }
+
+.youtube{
+    display: flex;
+
+
+
+
+}
+}
+
+
+
+
+
+
+
+
+
